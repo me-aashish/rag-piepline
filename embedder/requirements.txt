@@ -1,0 +1,23 @@
+# Env + Utils
+python-dotenv==1.0.1
+requests==2.32.3
+beautifulsoup4==4.12.3
+tqdm==4.66.5
+uvicorn==0.30.1
+fastapi==0.111.0
+
+# Qdrant client
+qdrant-client==1.9.0
+
+# Embeddings client (to call embedder API)
+sentence-transformers==2.2.2
+huggingface-hub==0.14.1
+
+# Torch (CPU-only, smaller than full GPU version)
+torch==2.2.0+cpu
+torchvision==0.17.0+cpu
+torchaudio==2.2.0+cpu
+-f https://download.pytorch.org/whl/cpu/torch_stable.html
+
+# Force compatible NumPy version
+numpy<2
